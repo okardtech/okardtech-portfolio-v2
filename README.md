@@ -1,1 +1,1 @@
-# okardtech-portfolio-v2
+# okardtech-portfoliog
